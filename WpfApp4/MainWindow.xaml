@@ -1,0 +1,29 @@
+﻿<Window x:Class="SimpleTextEditor.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Текстовый редактор" 
+        Height="600" 
+        Width="800"
+        WindowStartupLocation="CenterScreen">
+
+    <DockPanel>
+        <!-- Панель инструментов -->
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Background="LightGray" Height="40">
+            <Button Content="Новый" Click="NewButton_Click" Width="60" Margin="5"/>
+            <Button Content="Открыть" Click="OpenButton_Click" Width="60" Margin="5"/>
+            <Button Content="Сохранить" Click="SaveButton_Click" Width="90" Margin="5"/>
+            <Button Content="Сохранить как" Click="SaveAsButton_Click" Width="93" Margin="5"/>
+        </StackPanel>
+
+        <!-- Основная область текста -->
+        <TextBox x:Name="TextEditor" 
+                AcceptsReturn="True"
+                AcceptsTab="True"
+                VerticalScrollBarVisibility="Auto"
+                HorizontalScrollBarVisibility="Auto"
+                FontFamily="Consolas"
+                FontSize="14"
+                TextChanged="TextEditor_TextChanged"/>
+
+    </DockPanel>
+</Window>
